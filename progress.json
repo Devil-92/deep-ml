@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:41:57.670Z",
+  "generated_at": "2026-12-23T09:07:08.365Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -194,6 +194,19 @@
       "path": "math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity",
       "first_solved_at": "2026-12-23T08:41:56.999Z",
       "last_pushed_at": "2026-12-23T08:41:56.999Z"
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-23T09:07:07.585Z",
+      "last_pushed_at": "2026-12-23T09:07:07.585Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
