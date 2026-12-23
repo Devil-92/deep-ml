@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:48:27.976Z",
+  "generated_at": "2026-12-23T18:11:12.996Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -290,6 +290,17 @@
       "path": "math/0031-regularization-and-generalization",
       "first_solved_at": "2026-12-23T15:48:27.179Z",
       "last_pushed_at": "2026-12-23T15:48:27.179Z"
+    },
+    "math:395": {
+      "kind": "math",
+      "id": "395",
+      "title": "Bayes Factor for a Fair Coin and the Bayesian Occam's Razor",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/395",
+      "path": "math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor",
+      "first_solved_at": "2026-12-23T18:11:12.121Z",
+      "last_pushed_at": "2026-12-23T18:11:12.121Z"
     }
   }
 }
