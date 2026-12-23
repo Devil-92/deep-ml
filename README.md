@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 8 problems · 0 labs · 8 math · 5 intuition
+**22** solved · 8 problems · 0 labs · 9 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-22 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-22 | [solution](math/0010-matrix-multiplication) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-23 | [solution](math/0013-solving-linear-systems) |
+| [Cox Proportional Hazards and the Hazard Ratio](https://www.deep-ml.com/math-problems/100) | hard | 2026-12-23 | [solution](math/0100-cox-proportional-hazards-and-the-hazard-ratio) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-12-23 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
 ## Intuition
